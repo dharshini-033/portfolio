@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WasteRescue | Sustainable Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sd.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home">♻ Waste<span>Rescue</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#explore">Explore Items</a>
+    <a href="#how">How It Works</a>
+  </nav>
+  <a class="nav-cta" href="#upload">+ List an Item</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">🌱 THE SUSTAINABLE MARKETPLACE</span>
+    <h1>One person's waste.<br><span>Another's treasure.</span></h1>
+    <p>Give useful things a second life. Buy, sell, donate or exchange pre-loved items and make your community greener.</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="#explore">Explore Items →</a>
+      <a class="button button-light" href="#upload">Share an Item</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>♻</strong><span>Reuse more</span></div>
+      <div><strong>♡</strong><span>Waste less</span></div>
+      <div><strong>🌱</strong><span>Live greener</span></div>
+    </div>
+  </div>
+
+  <div class="hero-art">
+    <div class="art-circle circle-one"></div>
+    <div class="art-circle circle-two"></div>
+    <div class="art-card-main">
+      <div class="art-leaf">♻</div>
+      <div class="art-plant">🌿</div>
+      <span class="art-caption">A little reuse<br>makes a big difference.</span>
+    </div>
+    <div class="floating-tag tag-top">🌍 Better for the planet</div>
+    <div class="floating-tag tag-bottom">✨ Give it a second life</div>
+  </div>
+</section>
+
+<section class="benefits" id="how">
+  <div class="benefit">
+    <span class="benefit-icon">📦</span>
+    <div><b>Give items a new home</b><small>Pass on things you no longer need.</small></div>
+  </div>
+  <div class="benefit">
+    <span class="benefit-icon">🤝</span>
+    <div><b>Connect with your community</b><small>Find useful items near you.</small></div>
+  </div>
+  <div class="benefit">
+    <span class="benefit-icon">🌱</span>
+    <div><b>Make a greener choice</b><small>Reuse today for a better tomorrow.</small></div>
+  </div>
+</section>
+
+<section class="market-section" id="explore">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">DISCOVER PRE-LOVED FINDS</span>
+      <h2>Explore available items</h2>
+      <p>Find something useful. Give something useful.</p>
+    </div>
+    <a class="text-link" href="#upload">Have something to share? <b>List it →</b></a>
+  </div>
+
+  <div class="toolbar">
+    <label class="search-box">
+      <span>⌕</span>
+      <input id="searchInput" type="search" placeholder="Search products...">
+    </label>
+    <select id="categoryFilter">
+      <option value="all">All categories</option>
+      <option>Books</option>
+      <option>Electronics</option>
+      <option>Furniture</option>
+      <option>Clothing</option>
+      <option>Home</option>
+      <option>Other</option>
+    </select>
+    <select id="offerFilter">
+      <option value="all">All offers</option>
+      <option>For Sale</option>
+      <option>Free</option>
+      <option>Exchange</option>
+    </select>
+  </div>
+
+  <div class="product-grid" id="productGrid">
+
+    <article class="product-card sample-card" data-category="Books" data-offer="Free">
+      <div class="product-image image-books">
+        <span class="product-emoji">📚</span>
+        <span class="offer-pill free-pill">FREE</span>
+      </div>
+      <div class="product-info">
+        <span class="category-label">BOOKS</span>
+        <h3>Books for a new reader</h3>
+        <p class="product-description">A collection of gently used books, ready for another reader.</p>
+        <div class="product-bottom"><strong>Free</strong><span>Sample listing</span></div>
+      </div>
+    </article>
+
+    <article class="product-card sample-card" data-category="Furniture" data-offer="For Sale">
+      <div class="product-image image-furniture">
+        <span class="product-emoji">🪑</span>
+        <span class="offer-pill sale-pill">FOR SALE</span>
+      </div>
+      <div class="product-info">
+        <span class="category-label">FURNITURE</span>
+        <h3>Wooden study chair</h3>
+        <p class="product-description">Useful chair in good condition. Give it a new place.</p>
+        <div class="product-bottom"><strong>₹450</strong><span>Sample listing</span></div>
+      </div>
+    </article>
+
+    <article class="product-card sample-card" data-category="Electronics" data-offer="Exchange">
+      <div class="product-image image-electronics">
+        <span class="product-emoji">🎧</span>
+        <span class="offer-pill exchange-pill">EXCHANGE</span>
+      </div>
+      <div class="product-info">
+        <span class="category-label">ELECTRONICS</span>
+        <h3>Headphones</h3>
+        <p class="product-description">Working headphones. Open to exchanging for useful items.</p>
+        <div class="product-bottom"><strong>Exchange</strong><span>Sample listing</span></div>
+      </div>
+    </article>
+
+  </div>
+  <p class="empty-state" id="emptyState" hidden>No items found. Try another search!</p>
+</section>
+
+<section class="upload-section" id="upload">
+  <div class="upload-intro">
+    <span class="eyebrow">PASS IT FORWARD</span>
+    <h2>Give your unused item<br>a <span>second life.</span></h2>
+    <p>List an item in a few simple steps. Someone else might be looking for exactly what you have.</p>
+    <div class="upload-note">💚 Every reused item is a small win for our planet.</div>
+  </div>
+
+  <form class="upload-form" id="itemForm">
+    <div class="form-title">
+      <div><span class="form-icon">＋</span><h3>List an item</h3></div>
+      <span class="required-note">* Required fields</span>
+    </div>
+
+    <div class="form-grid">
+      <label class="field full">Product name *
+        <input id="productName" required maxlength="60" placeholder="e.g. Wooden study table">
+      </label>
+
+      <label class="field">Category *
+        <select id="productCategory" required>
+          <option value="">Choose category</option>
+          <option>Books</option>
+          <option>Electronics</option>
+          <option>Furniture</option>
+          <option>Clothing</option>
+          <option>Home</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label class="field">Condition *
+        <select id="condition" required>
+          <option value="">Choose condition</option>
+          <option>Like New</option>
+          <option>Good</option>
+          <option>Fair</option>
+        </select>
+      </label>
+
+      <label class="field full">Description *
+        <textarea id="description" required rows="3" maxlength="300" placeholder="Describe your item..."></textarea>
+      </label>
+
+      <label class="field">Offer type *
+        <select id="offerType" required>
+          <option>For Sale</option>
+          <option>Free</option>
+          <option>Exchange</option>
+        </select>
+      </label>
+
+      <label class="field" id="priceField">Price (₹)
+        <input id="price" type="number" min="0" placeholder="Enter amount">
+      </label>
+
+      <label class="field">Contact email *
+        <input id="email" type="email" required placeholder="you@example.com">
+      </label>
+
+      <label class="field">Upload image
+        <input id="imageFile" type="file" accept="image/*">
+      </label>
+    </div>
+
+    <button class="button button-primary submit-button" type="submit">Publish Item →</button>
+    <p class="form-message" id="formMessage"></p>
+  </form>
+</section>
+</main>
+
+<footer class="site-footer">
+  <a class="brand footer-brand" href="#home">♻ Waste<span>Rescue</span></a>
+  <p>Rescue More. Waste Less. Give Things a Second Life.</p>
+  <small>Made for a greener tomorrow · WasteRescue</small>
+</footer>
+
+<script src="sdg.js"></script>
+</body>
+</html>
